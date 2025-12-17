@@ -33,6 +33,7 @@ setup(
                 'offboard_ship_land_sim = px4_offboard.offboard_ship_land_sim:main',
                 'offboard_test = px4_offboard.offboard_test:main',
                 'land_test = px4_offboard.land_test:main',
+                'velocity_test = px4_offboard.velocity_test:main',
         ],
     },
 )

@@ -10,12 +10,12 @@ commands = [
     "MicroXRCEAgent udp4 -p 8888",
 
     # Open rqt image
-    "rqt",
+    #"rqt",
 
     # Run the PX4 SITL simulation
-    "cd ~/px4/PX4-Autopilot && make px4_sitl gz_x500_dual_cam_aruco_dual_ids",
+    "cd ~/px4/115/PX4-Autopilot && make px4_sitl gz_x500",
 
-    "cd ~/offb/offboard_ladder && source install/setup.bash && ros2 launch aruco_tracker front_camera_aruco.launch.py",
+    #"cd ~/offb/offboard_ladder && source install/setup.bash && ros2 launch aruco_tracker front_camera_aruco.launch.py",
 
     # "cd ~/offb/offboard_ladder && source install/setup.bash && ros2 run px4_offboard offboard_ship_land",
 
