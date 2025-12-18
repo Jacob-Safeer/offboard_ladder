@@ -34,6 +34,7 @@ setup(
                 'offboard_test = px4_offboard.offboard_test:main',
                 'land_test = px4_offboard.land_test:main',
                 'velocity_test = px4_offboard.velocity_test:main',
+                'vonly_test = px4_offboard.vonly_test:main',
         ],
     },
 )
